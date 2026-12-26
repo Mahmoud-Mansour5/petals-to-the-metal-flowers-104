@@ -1,5 +1,7 @@
 # Petals to the Metal — 104-class flower classification
 
+![Petals to the Metal](preview-petals.png)
+
 Seven Kaggle notebooks that document the dataset, train and compare five kinds of classifier on it, and test a
 vision-language model zero-shot. Written for the Deep Learning final project (Fall 2026).
 
